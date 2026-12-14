@@ -8,15 +8,9 @@
      "version": "2026-08-25",
      "spec": "https://ucp.dev/2026-08-25/schemas/service.json",
      "schema": "https://ucp.dev/2026-08-25/schemas/service.json",
-     "id": "https://maujual-audit.example/agent",
-     "config": {
-      "tools": [
-       "get_checkout",
-       "get_order",
-       "get_cart"
-      ],
-      "payment_instruments": []
-     }
+     "transport": "mcp",
+     "endpoint": "https://cdn.jsdelivr.net/gh/sigbuz321-jpg/maujual-ucp-profile@main/profile.json",
+     "id": "https://maujual-audit.example/agent"
     }
    ]
   },
@@ -26,14 +20,7 @@
      "version": "2026-08-25",
      "spec": "https://ucp.dev/2026-08-25/schemas/capability.json",
      "schema": "https://ucp.dev/2026-08-25/schemas/capability.json",
-     "id": "https://maujual-audit.example/agent",
-     "config": {
-      "tools": [
-       "get_checkout",
-       "get_order",
-       "get_cart"
-      ]
-     }
+     "id": "https://maujual-audit.example/agent"
     }
    ]
   },
@@ -42,13 +29,5 @@
  "version": "2026-08-25",
  "spec": "https://ucp.dev/2026-08-25/schemas/ucp.json",
  "schema": "https://ucp.dev/2026-08-25/schemas/ucp.json",
- "id": "https://maujual-audit.example/agent",
- "config": {
-  "tools": [
-   "get_checkout",
-   "get_order",
-   "get_cart"
-  ],
-  "payment_instruments": []
- }
+ "id": "https://maujual-audit.example/agent"
 }
